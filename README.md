@@ -56,7 +56,7 @@ Requires Python 3.10 or newer (developed on Python 3.14).
 **1. Clone the repository and install dependencies**
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Vitalii-Kozmyn/Store-Sales---Time-Series-Forecasting.git
 cd Store-Sales
 
 python -m venv .venv
